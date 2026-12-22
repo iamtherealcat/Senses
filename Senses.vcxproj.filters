@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="assets"><UniqueIdentifier>{0CE80404-67A1-56DD-AFC2-B3ACB6EF6CC4}</UniqueIdentifier></Filter>
+    <Filter Include="assets\fonts"><UniqueIdentifier>{36B2385B-5E58-5A79-8092-4EA47A84DBA0}</UniqueIdentifier></Filter>
+    <Filter Include="assets\model"><UniqueIdentifier>{8C9BA03C-5879-5998-A1A1-9B437575C5AE}</UniqueIdentifier></Filter>
+    <Filter Include="src"><UniqueIdentifier>{A035BA17-F3B1-5F54-92DA-7D51BC7B7B2B}</UniqueIdentifier></Filter>
+    <Filter Include="src\app"><UniqueIdentifier>{6215EBC2-07AD-5C8E-9F72-1FEF0A636BD0}</UniqueIdentifier></Filter>
+    <Filter Include="src\config"><UniqueIdentifier>{F3D0205F-CCF1-55DD-B745-CE5F4922FB6D}</UniqueIdentifier></Filter>
+    <Filter Include="src\platform"><UniqueIdentifier>{736D10D4-908F-5D49-B69C-A50DEC33F0B3}</UniqueIdentifier></Filter>
+    <Filter Include="src\platform\dx11"><UniqueIdentifier>{13157229-1E7B-5A8E-AA27-9F946639E057}</UniqueIdentifier></Filter>
+    <Filter Include="src\resources"><UniqueIdentifier>{746B1D45-DE56-5AA5-A41F-08E3A69A4EEB}</UniqueIdentifier></Filter>
+    <Filter Include="src\ui"><UniqueIdentifier>{B42E39C7-968F-518B-8580-ECA189E4663F}</UniqueIdentifier></Filter>
+    <Filter Include="src\widgets"><UniqueIdentifier>{9C447B40-5322-56C8-9775-2484A02F75C3}</UniqueIdentifier></Filter>
+    <Filter Include="tests"><UniqueIdentifier>{4DDDCF18-C1D4-5C39-9AEA-BC5E578DA3F0}</UniqueIdentifier></Filter>
+    <Filter Include="third_party"><UniqueIdentifier>{CC60E188-60A9-5D61-A6CD-C69C3EC3686E}</UniqueIdentifier></Filter>
+    <Filter Include="third_party\imgui"><UniqueIdentifier>{91ADDE7A-667B-5080-B52E-7A227E9BB418}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="assets\fonts\FontAwesome-LICENSE.txt"><Filter>assets\fonts</Filter></None>
+    <None Include="assets\fonts\Inter-685.ttf"><Filter>assets\fonts</Filter></None>
+    <None Include="assets\fonts\Inter-Medium.ttf"><Filter>assets\fonts</Filter></None>
+    <None Include="assets\fonts\Inter-OFL.txt"><Filter>assets\fonts</Filter></None>
+    <None Include="assets\fonts\Inter-Regular.ttf"><Filter>assets\fonts</Filter></None>
+    <None Include="assets\fonts\fa-solid-900.ttf"><Filter>assets\fonts</Filter></None>
+    <None Include="assets\model\agent.bin"><Filter>assets\model</Filter></None>
+    <None Include="assets\model\body.png"><Filter>assets\model</Filter></None>
+    <None Include="assets\model\gloves.png"><Filter>assets\model</Filter></None>
+    <None Include="assets\model\hat.png"><Filter>assets\model</Filter></None>
+    <None Include="assets\model\head.png"><Filter>assets\model</Filter></None>
+    <None Include="assets\model\legs.png"><Filter>assets\model</Filter></None>
+    <None Include="assets\model\sources.json"><Filter>assets\model</Filter></None>
+    <ClCompile Include="src\app\main.cpp"><Filter>src\app</Filter></ClCompile>
+    <ClInclude Include="src\config\layout.hpp"><Filter>src\config</Filter></ClInclude>
+    <ClInclude Include="src\config\profiles.hpp"><Filter>src\config</Filter></ClInclude>
+    <ClInclude Include="src\platform\dx11\mesh.hpp"><Filter>src\platform\dx11</Filter></ClInclude>
+    <ClCompile Include="src\platform\dx11\render.cpp"><Filter>src\platform\dx11</Filter></ClCompile>
+    <ClInclude Include="src\platform\dx11\render.hpp"><Filter>src\platform\dx11</Filter></ClInclude>
+    <ClInclude Include="src\platform\dx11\silk.hpp"><Filter>src\platform\dx11</Filter></ClInclude>
+    <ResourceCompile Include="src\resources\assets.rc"><Filter>src\resources</Filter></ResourceCompile>
+    <ClInclude Include="src\ui\figure.hpp"><Filter>src\ui</Filter></ClInclude>
+    <ClInclude Include="src\ui\pose.hpp"><Filter>src\ui</Filter></ClInclude>
+    <ClCompile Include="src\ui\screen.cpp"><Filter>src\ui</Filter></ClCompile>
+    <ClInclude Include="src\ui\screen.hpp"><Filter>src\ui</Filter></ClInclude>
+    <ClInclude Include="src\widgets\controls.hpp"><Filter>src\widgets</Filter></ClInclude>
+    <ClInclude Include="src\widgets\draw.hpp"><Filter>src\widgets</Filter></ClInclude>
+    <ClInclude Include="tests\interactions.hpp"><Filter>tests</Filter></ClInclude>
+    <ClInclude Include="tests\replay.hpp"><Filter>tests</Filter></ClInclude>
+    <None Include="third_party\imgui\LICENSE.txt"><Filter>third_party\imgui</Filter></None>
+    <ClInclude Include="third_party\imgui\imconfig.h"><Filter>third_party\imgui</Filter></ClInclude>
+    <ClCompile Include="third_party\imgui\imgui.cpp"><Filter>third_party\imgui</Filter></ClCompile>
+    <ClInclude Include="third_party\imgui\imgui.h"><Filter>third_party\imgui</Filter></ClInclude>
+    <ClCompile Include="third_party\imgui\imgui_draw.cpp"><Filter>third_party\imgui</Filter></ClCompile>
+    <ClCompile Include="third_party\imgui\imgui_impl_dx11.cpp"><Filter>third_party\imgui</Filter></ClCompile>
+    <ClInclude Include="third_party\imgui\imgui_impl_dx11.h"><Filter>third_party\imgui</Filter></ClInclude>
+    <ClCompile Include="third_party\imgui\imgui_impl_win32.cpp"><Filter>third_party\imgui</Filter></ClCompile>
+    <ClInclude Include="third_party\imgui\imgui_impl_win32.h"><Filter>third_party\imgui</Filter></ClInclude>
+    <ClInclude Include="third_party\imgui\imgui_internal.h"><Filter>third_party\imgui</Filter></ClInclude>
+    <ClCompile Include="third_party\imgui\imgui_tables.cpp"><Filter>third_party\imgui</Filter></ClCompile>
+    <ClCompile Include="third_party\imgui\imgui_widgets.cpp"><Filter>third_party\imgui</Filter></ClCompile>
+    <ClInclude Include="third_party\imgui\imstb_rectpack.h"><Filter>third_party\imgui</Filter></ClInclude>
+    <ClInclude Include="third_party\imgui\imstb_textedit.h"><Filter>third_party\imgui</Filter></ClInclude>
+    <ClInclude Include="third_party\imgui\imstb_truetype.h"><Filter>third_party\imgui</Filter></ClInclude>
+  </ItemGroup>
+</Project>

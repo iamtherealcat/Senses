@@ -1,0 +1,175 @@
+{
+  "game": "Counter-Strike 2, local Steam install (app 730)",
+  "model": "agents/models/ctm_fbi/ctm_fbi_variantc.vmdl_c",
+  "sha256": "0023c4c9f14b48248e5fa61a86eb2244ea3e30a771e7cdd9688df4843e36d648",
+  "height_units": 78.26214206591249,
+  "bones": {
+    "head_0": [
+      0.0,
+      0.90464,
+      -0.01744
+    ],
+    "neck_0": [
+      0.0,
+      0.83437,
+      -0.03943
+    ],
+    "spine_3": [
+      0.0,
+      0.75127,
+      -0.04436
+    ],
+    "spine_2": [
+      0.0,
+      0.67154,
+      -0.02943
+    ],
+    "spine_1": [
+      0.0,
+      0.61093,
+      -0.02932
+    ],
+    "pelvis": [
+      0.0,
+      0.54738,
+      -0.03646
+    ],
+    "arm_upper_L": [
+      0.09174,
+      0.78799,
+      -0.04266
+    ],
+    "arm_lower_L": [
+      0.18785,
+      0.67298,
+      -0.05749
+    ],
+    "hand_L": [
+      0.26785,
+      0.56383,
+      -0.01579
+    ],
+    "arm_upper_R": [
+      -0.09174,
+      0.78799,
+      -0.04266
+    ],
+    "arm_lower_R": [
+      -0.18785,
+      0.67298,
+      -0.05749
+    ],
+    "hand_R": [
+      -0.26785,
+      0.56383,
+      -0.01579
+    ],
+    "leg_upper_L": [
+      0.0472,
+      0.49919,
+      -0.02479
+    ],
+    "leg_lower_L": [
+      0.05627,
+      0.27064,
+      -0.02148
+    ],
+    "ankle_L": [
+      0.05759,
+      0.05552,
+      -0.04517
+    ],
+    "leg_upper_R": [
+      -0.0472,
+      0.49919,
+      -0.02479
+    ],
+    "leg_lower_R": [
+      -0.05627,
+      0.27063,
+      -0.02148
+    ],
+    "ankle_R": [
+      -0.0576,
+      0.05552,
+      -0.04517
+    ]
+  },
+  "parts": [
+    {
+      "part": "hat",
+      "vertices": 2490,
+      "triangles": 3315,
+      "material": "characters/models/ctm_fbi/materials/ctm_fbi_v2_hat_glasses_radio_varianta.vmat",
+      "texture": "characters/models/ctm_fbi/materials/ctm_fbi_v2_hat_glasses_radio_varianta_color_psd_3a547e9.vtex",
+      "size": [
+        1024,
+        1024
+      ],
+      "uv": [
+        0.005127109591967528,
+        0.9929807428205206
+      ]
+    },
+    {
+      "part": "head",
+      "vertices": 1247,
+      "triangles": 2088,
+      "material": "characters/models/ctm_fbi/materials/ctm_fbi_v2_head_variantc.vmat",
+      "texture": "characters/models/ctm_fbi/materials/ctm_fbi_v2_head_variantc_color_psd_296d3d0.vtex",
+      "size": [
+        1024,
+        1024
+      ],
+      "uv": [
+        0.010803552354503006,
+        0.988586077455977
+      ]
+    },
+    {
+      "part": "legs",
+      "vertices": 1374,
+      "triangles": 2152,
+      "material": "characters/models/ctm_fbi/materials/ctm_fbi_v2_lower_body_variantc.vmat",
+      "texture": "characters/models/ctm_fbi/materials/ctm_fbi_v2_lower_body_variantc_color_psd_30bd8c0f.vtex",
+      "size": [
+        1024,
+        1024
+      ],
+      "uv": [
+        0.003631702627643666,
+        0.9955442976165044
+      ]
+    },
+    {
+      "part": "body",
+      "vertices": 7175,
+      "triangles": 10073,
+      "material": "characters/models/ctm_fbi/materials/ctm_fbi_v2_body_varianta.vmat",
+      "texture": "characters/models/ctm_fbi/materials/ctm_fbi_v2_body_varianta_color_psd_18ba03d2.vtex",
+      "size": [
+        1024,
+        1024
+      ],
+      "uv": [
+        0.0014038514358958708,
+        0.9982299264503922
+      ]
+    },
+    {
+      "part": "gloves",
+      "vertices": 2052,
+      "triangles": 2966,
+      "material": "characters/models/shared/arms/glove_hardknuckle/materials/glove_hardknuckle_black.vmat",
+      "texture": "characters/models/shared/arms/glove_hardknuckle/materials/glove_hardknuckle_black_color_psd_8f00aa00.vtex",
+      "size": [
+        1024,
+        1024
+      ],
+      "uv": [
+        0.010467848750267038,
+        0.9936521500289925
+      ]
+    }
+  ]
+}
